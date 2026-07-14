@@ -1,0 +1,6 @@
+baseURL: "https://brianzhang198.github.io/BlogTest/"
+languageCode: "zh-cn"
+title: "BrianZhang 的博客"
+theme: "anubis"
+pagination:
+  pagerSize: 10
